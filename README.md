@@ -7,6 +7,7 @@
 Real-time WebRTC peer-to-peer video interviewing, WebSocket session synchronization, and pure-NumPy **CNN-BiLSTM + Squeeze-and-Excitation + Temporal Attention** facial-expression analytics backed by **FastAPI**, **React**, and **Supabase**.
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-truthlens--lovat--gamma.vercel.app-22d3ee?style=for-the-badge&labelColor=0f172a)](https://truthlens-lovat-gamma.vercel.app)
+[![Demo Video](https://img.shields.io/badge/🎬_Video_Demo-YouTube-ef4444?style=for-the-badge&logo=youtube&labelColor=0f172a)](https://youtu.be/eqZYe7WvYz4?si=SqQ4uCeusXJKHuzW)
 [![Backend Health](https://img.shields.io/badge/Backend_Health-Render_API-10b981?style=for-the-badge&labelColor=0f172a)](https://truthlens-backend-1ia4.onrender.com/health)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-38bdf8?style=for-the-badge&logo=github&labelColor=0f172a)](https://github.com/N-PRANAV-SAI/TruthLens-AI-Driven-Behavioral-Technical-Interview-Analytics)
 
@@ -21,6 +22,12 @@ Real-time WebRTC peer-to-peer video interviewing, WebSocket session synchronizat
 </div>
 
 > **Explore the Live App:** Open **[truthlens-lovat-gamma.vercel.app](https://truthlens-lovat-gamma.vercel.app)** to view the platform. To access protected dashboards, create rooms, or test WebRTC interviews, sign up for a free **Interviewer** or **Candidate** account. *(Note: The Render free-tier backend sleeps after 15 minutes of inactivity and wakes automatically within ~30–50 seconds on the first request.)*
+
+## Screenshots
+
+| Landing & Neural Architecture | Live WebRTC & Emotion Timeline | Interviewer Session Analytics (`/report`) |
+|---|---|---|
+| ![TruthLens Landing](assets/screenshots/home.png) | ![TruthLens Live Room](assets/screenshots/demo-workflow.png) | ![TruthLens Analytics Report](assets/screenshots/results.png) |
 
 ---
 
